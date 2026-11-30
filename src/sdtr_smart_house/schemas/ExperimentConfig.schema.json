@@ -1,0 +1,117 @@
+{
+  "$defs": {
+    "DegradationProfile": {
+      "enum": [
+        "ByPass",
+        "Medium_Signal",
+        "Poor_Signal"
+      ],
+      "title": "DegradationProfile",
+      "type": "string"
+    },
+    "QoS": {
+      "enum": [
+        0,
+        1,
+        2
+      ],
+      "title": "QoS",
+      "type": "integer"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "experiment_id": {
+      "maxLength": 100,
+      "minLength": 3,
+      "title": "Experiment Id",
+      "type": "string"
+    },
+    "scenario_id": {
+      "default": "CUSTOM",
+      "title": "Scenario Id",
+      "type": "string"
+    },
+    "repetition": {
+      "minimum": 1,
+      "title": "Repetition",
+      "type": "integer"
+    },
+    "mode": {
+      "default": "CORE",
+      "enum": [
+        "CORE",
+        "COMPLEMENTARY"
+      ],
+      "title": "Mode",
+      "type": "string"
+    },
+    "qos": {
+      "$ref": "#/$defs/QoS"
+    },
+    "room_count": {
+      "maximum": 500,
+      "minimum": 1,
+      "title": "Room Count",
+      "type": "integer"
+    },
+    "duration_seconds": {
+      "maximum": 86400,
+      "minimum": 1,
+      "title": "Duration Seconds",
+      "type": "integer"
+    },
+    "drain_seconds": {
+      "maximum": 300,
+      "minimum": 0,
+      "title": "Drain Seconds",
+      "type": "integer"
+    },
+    "start_delay_seconds": {
+      "maximum": 300,
+      "minimum": 1,
+      "title": "Start Delay Seconds",
+      "type": "integer"
+    },
+    "random_seed": {
+      "title": "Random Seed",
+      "type": "integer"
+    },
+    "default_degradation": {
+      "$ref": "#/$defs/DegradationProfile",
+      "default": "ByPass"
+    },
+    "sensor_overrides": {
+      "additionalProperties": {
+        "$ref": "#/$defs/DegradationProfile"
+      },
+      "title": "Sensor Overrides",
+      "type": "object"
+    },
+    "required_nodes": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Required Nodes",
+      "type": "array"
+    }
+  },
+  "required": [
+    "experiment_id",
+    "repetition",
+    "qos",
+    "room_count",
+    "duration_seconds",
+    "drain_seconds",
+    "start_delay_seconds",
+    "random_seed"
+  ],
+  "title": "ExperimentConfig",
+  "type": "object"
+}

@@ -1,0 +1,19 @@
+mqtt:
+  host: null
+  port: 1883
+  keepalive_seconds: 30
+  username: null
+  password: null
+experiment:
+  mode: CORE
+  duration_seconds: 300
+  drain_seconds: 10
+  start_delay_seconds: 10
+  qos: 0
+  room_count: 1
+  seed: 52162
+  degradation_profile: ByPass
+room:
+  prefix: T1
+processor:
+  database_path: data/experiments.sqlite
