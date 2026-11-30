@@ -1,0 +1,83 @@
+{
+  "$defs": {
+    "SensorType": {
+      "enum": [
+        "luminosity",
+        "humidity",
+        "temperature",
+        "door",
+        "presence"
+      ],
+      "title": "SensorType",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "experiment_id": {
+      "title": "Experiment Id",
+      "type": "string"
+    },
+    "message_id": {
+      "title": "Message Id",
+      "type": "string"
+    },
+    "sensor_id": {
+      "title": "Sensor Id",
+      "type": "string"
+    },
+    "sensor_type": {
+      "$ref": "#/$defs/SensorType"
+    },
+    "sequence_number": {
+      "title": "Sequence Number",
+      "type": "integer"
+    },
+    "received_at_utc": {
+      "format": "date-time",
+      "title": "Received At Utc",
+      "type": "string"
+    },
+    "processed_at_utc": {
+      "format": "date-time",
+      "title": "Processed At Utc",
+      "type": "string"
+    },
+    "latency_ms": {
+      "title": "Latency Ms",
+      "type": "number"
+    },
+    "deadline_ms": {
+      "title": "Deadline Ms",
+      "type": "integer"
+    },
+    "deadline_met": {
+      "title": "Deadline Met",
+      "type": "boolean"
+    },
+    "duplicate": {
+      "title": "Duplicate",
+      "type": "boolean"
+    },
+    "operationally_accepted": {
+      "title": "Operationally Accepted",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "experiment_id",
+    "message_id",
+    "sensor_id",
+    "sensor_type",
+    "sequence_number",
+    "received_at_utc",
+    "processed_at_utc",
+    "latency_ms",
+    "deadline_ms",
+    "deadline_met",
+    "duplicate",
+    "operationally_accepted"
+  ],
+  "title": "ProcessedMetric",
+  "type": "object"
+}
