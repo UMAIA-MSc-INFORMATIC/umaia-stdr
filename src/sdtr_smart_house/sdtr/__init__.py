@@ -1,1 +1,1 @@
-__version__ = "1.0.0"
+"""SDTR Smart House 2.0."""

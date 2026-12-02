@@ -1,0 +1,9 @@
+scenarios:
+  T01: {qos: 0, room_count: 1}
+  T02: {qos: 1, room_count: 1}
+  T03: {qos: 0, room_count: 5}
+  T04: {qos: 1, room_count: 5}
+  T05: {qos: 0, room_count: 10}
+  T06: {qos: 1, room_count: 10}
+  T07: {qos: 0, room_count: 20}
+  T08: {qos: 1, room_count: 20}

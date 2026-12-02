@@ -1,0 +1,61 @@
+{
+  "$defs": {
+    "NodeState": {
+      "enum": [
+        "CONNECTED",
+        "CONFIGURED",
+        "READY",
+        "RUNNING",
+        "DRAINING",
+        "COMPLETED",
+        "ERROR"
+      ],
+      "title": "NodeState",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "experiment_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Experiment Id"
+    },
+    "node_id": {
+      "title": "Node Id",
+      "type": "string"
+    },
+    "state": {
+      "$ref": "#/$defs/NodeState"
+    },
+    "timestamp_utc": {
+      "format": "date-time",
+      "title": "Timestamp Utc",
+      "type": "string"
+    },
+    "detail": {
+      "additionalProperties": true,
+      "title": "Detail",
+      "type": "object"
+    }
+  },
+  "required": [
+    "node_id",
+    "state"
+  ],
+  "title": "NodeStatus",
+  "type": "object"
+}

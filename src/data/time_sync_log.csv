@@ -1,0 +1,5 @@
+timestamp,node,service,source,samples,mean_offset_ms,median_offset_ms,min_offset_ms,max_offset_ms,mean_absolute_offset_ms,status
+2026-12-01T20:10:32Z,windows,w32time,time.windows.com,20,-2.898,-0.068,-11.821,5.380,5.614,ACCEPTED
+
+timestamp,node,service,source,last_offset_ms,rms_offset_ms,root_dispersion_ms,status
+2026-12-01T19:58:19Z,ubuntu,chrony,ntp-nts-3.ps5.canonical.com,-0.485,0.529,3.440,ACCEPTED

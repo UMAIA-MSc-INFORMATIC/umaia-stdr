@@ -1,19 +1,35 @@
 mqtt:
-  host: null
-  port: 1883
+  host: 192.168.1.147
+  port: 40000
+  username: sdtr
+  password_env: SDTR_MQTT_PASSWORD
   keepalive_seconds: 30
-  username: null
-  password: null
-experiment:
-  mode: CORE
-  duration_seconds: 300
-  drain_seconds: 10
-  start_delay_seconds: 10
-  qos: 0
-  room_count: 1
-  seed: 52162
-  degradation_profile: ByPass
-room:
-  prefix: T1
-processor:
+central:
   database_path: data/experiments.sqlite
+  web_host: 127.0.0.1
+  web_port: 8080
+  sqlite:
+    journal_mode: WAL
+    busy_timeout_ms: 30000
+    synchronous: NORMAL
+experiment:
+  experiment_id: PILOT-WEB-001
+  mode: CORE
+  qos: 1
+  room_count: 1
+  duration_seconds: 60
+  drain_seconds: 10
+  start_delay_seconds: 15
+  random_seed: 52162
+  degradation_profile: ByPass
+  required_nodes: [windows-central, windows-kitchen, android-room]
+  sensors:
+    luminosity: {period_ms: 1000, deadline_ms: 800, unit: lux, minimum: 0, maximum: 1000, initial: 300, max_step: 40}
+    temperature: {period_ms: 2000, deadline_ms: 1000, unit: C, minimum: 15, maximum: 30, initial: 21, max_step: 0.3}
+    humidity: {period_ms: 5000, deadline_ms: 2000, unit: percent, minimum: 30, maximum: 80, initial: 50, max_step: 1}
+    door: {deadline_ms: 500, unit: state, event_interval_min_ms: 8000, event_interval_max_ms: 20000}
+    presence: {deadline_ms: 500, unit: state, event_interval_min_ms: 5000, event_interval_max_ms: 15000}
+  profiles:
+    ByPass: {base_delay_ms: 0, jitter_ms: 0, loss_probability: 0.0}
+    Medium_Signal: {base_delay_ms: 40, jitter_ms: 20, loss_probability: 0.01}
+    Poor_Signal: {base_delay_ms: 150, jitter_ms: 100, loss_probability: 0.05}

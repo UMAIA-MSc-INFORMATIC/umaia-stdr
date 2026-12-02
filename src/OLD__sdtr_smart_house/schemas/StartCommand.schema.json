@@ -1,0 +1,32 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "experiment_id": {
+      "title": "Experiment Id",
+      "type": "string"
+    },
+    "start_at_utc": {
+      "format": "date-time",
+      "title": "Start At Utc",
+      "type": "string"
+    },
+    "stop_at_utc": {
+      "format": "date-time",
+      "title": "Stop At Utc",
+      "type": "string"
+    }
+  },
+  "required": [
+    "experiment_id",
+    "start_at_utc",
+    "stop_at_utc"
+  ],
+  "title": "StartCommand",
+  "type": "object"
+}

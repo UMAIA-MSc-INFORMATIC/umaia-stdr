@@ -1,0 +1,145 @@
+{
+  "$defs": {
+    "Profile": {
+      "enum": [
+        "ByPass",
+        "Medium_Signal",
+        "Poor_Signal"
+      ],
+      "title": "Profile",
+      "type": "string"
+    },
+    "QoS": {
+      "enum": [
+        0,
+        1,
+        2
+      ],
+      "title": "QoS",
+      "type": "integer"
+    },
+    "SensorType": {
+      "enum": [
+        "luminosity",
+        "temperature",
+        "humidity",
+        "door",
+        "presence"
+      ],
+      "title": "SensorType",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "experiment_id": {
+      "title": "Experiment Id",
+      "type": "string"
+    },
+    "message_id": {
+      "title": "Message Id",
+      "type": "string"
+    },
+    "sequence_number": {
+      "minimum": 1,
+      "title": "Sequence Number",
+      "type": "integer"
+    },
+    "node_id": {
+      "title": "Node Id",
+      "type": "string"
+    },
+    "room_id": {
+      "title": "Room Id",
+      "type": "string"
+    },
+    "sensor_id": {
+      "title": "Sensor Id",
+      "type": "string"
+    },
+    "sensor_type": {
+      "$ref": "#/$defs/SensorType"
+    },
+    "trigger_type": {
+      "enum": [
+        "PERIODIC",
+        "EVENT"
+      ],
+      "title": "Trigger Type",
+      "type": "string"
+    },
+    "value": {
+      "title": "Value"
+    },
+    "unit": {
+      "title": "Unit",
+      "type": "string"
+    },
+    "temporal_class": {
+      "enum": [
+        "SOFT",
+        "FIRM"
+      ],
+      "title": "Temporal Class",
+      "type": "string"
+    },
+    "deadline_ms": {
+      "exclusiveMinimum": 0,
+      "title": "Deadline Ms",
+      "type": "integer"
+    },
+    "configured_qos": {
+      "$ref": "#/$defs/QoS"
+    },
+    "degradation_profile": {
+      "$ref": "#/$defs/Profile"
+    },
+    "generated_at_utc": {
+      "format": "date-time",
+      "title": "Generated At Utc",
+      "type": "string"
+    },
+    "publish_requested_at_utc": {
+      "format": "date-time",
+      "title": "Publish Requested At Utc",
+      "type": "string"
+    },
+    "simulated_delay_ms": {
+      "minimum": 0,
+      "title": "Simulated Delay Ms",
+      "type": "integer"
+    },
+    "simulated_drop": {
+      "default": false,
+      "title": "Simulated Drop",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "experiment_id",
+    "message_id",
+    "sequence_number",
+    "node_id",
+    "room_id",
+    "sensor_id",
+    "sensor_type",
+    "trigger_type",
+    "value",
+    "unit",
+    "temporal_class",
+    "deadline_ms",
+    "configured_qos",
+    "degradation_profile",
+    "generated_at_utc",
+    "publish_requested_at_utc",
+    "simulated_delay_ms"
+  ],
+  "title": "SensorMessage",
+  "type": "object"
+}
