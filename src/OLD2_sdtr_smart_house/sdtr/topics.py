@@ -1,0 +1,5 @@
+CONFIG="sdtr/control/config"; START="sdtr/control/start"; STOP="sdtr/control/stop"; ABORT="sdtr/control/abort"
+TELEMETRY="sdtr/telemetry/+/+"; EVENTS="sdtr/events/+/+"; STATUS="sdtr/nodes/+/status"; SUMMARY="sdtr/nodes/+/summary"
+def data(room,typ): return f"sdtr/{'events' if typ in ('door','presence') else 'telemetry'}/{room}/{typ}"
+def status(node): return f"sdtr/nodes/{node}/status"
+def summary(node): return f"sdtr/nodes/{node}/summary"

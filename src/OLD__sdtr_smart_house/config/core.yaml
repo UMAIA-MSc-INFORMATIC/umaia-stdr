@@ -1,0 +1,27 @@
+mqtt:
+  host: 192.168.1.147
+  port: 40000
+  keepalive_seconds: 30
+  username: sdtr
+  password: sdtr123
+experiment:
+  mode: CORE
+  duration_seconds: 300
+  drain_seconds: 10
+  start_delay_seconds: 10
+  qos: 0
+  room_count: 1
+  seed: 52162
+  degradation_profile: ByPass
+room:
+  prefix: T1
+processor:
+  database_path: data/experiments.sqlite
+  node_id: windows-central
+  queue_max_size: 10000
+  batch_size: 100
+  batch_interval_ms: 500
+  reject_foreign_experiments: true
+logging:
+  level: INFO
+  directory: data/logs

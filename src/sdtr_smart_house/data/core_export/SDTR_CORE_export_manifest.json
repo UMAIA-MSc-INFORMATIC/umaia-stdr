@@ -1,0 +1,175 @@
+{
+  "exported_at_utc": "2026-12-02T19:20:36.213057+00:00",
+  "scope": "Official CORE experiments only; CORE-T01-REP01 through CORE-T08-REP05",
+  "source_database_filename": "experiments.sqlite",
+  "official_experiments_found": 40,
+  "expected_experiments": 40,
+  "missing_experiments": [],
+  "table_row_counts": {
+    "metrics": 226600,
+    "producer_summaries": 1400
+  },
+  "per_experiment": {
+    "CORE-T01-REP01": {
+      "metrics": 1585,
+      "producer_summaries": 11
+    },
+    "CORE-T01-REP02": {
+      "metrics": 1585,
+      "producer_summaries": 11
+    },
+    "CORE-T01-REP03": {
+      "metrics": 1585,
+      "producer_summaries": 11
+    },
+    "CORE-T01-REP04": {
+      "metrics": 1585,
+      "producer_summaries": 11
+    },
+    "CORE-T01-REP05": {
+      "metrics": 1585,
+      "producer_summaries": 11
+    },
+    "CORE-T02-REP01": {
+      "metrics": 1585,
+      "producer_summaries": 11
+    },
+    "CORE-T02-REP02": {
+      "metrics": 1585,
+      "producer_summaries": 11
+    },
+    "CORE-T02-REP03": {
+      "metrics": 1585,
+      "producer_summaries": 11
+    },
+    "CORE-T02-REP04": {
+      "metrics": 1585,
+      "producer_summaries": 11
+    },
+    "CORE-T02-REP05": {
+      "metrics": 1585,
+      "producer_summaries": 11
+    },
+    "CORE-T03-REP01": {
+      "metrics": 3625,
+      "producer_summaries": 23
+    },
+    "CORE-T03-REP02": {
+      "metrics": 3625,
+      "producer_summaries": 23
+    },
+    "CORE-T03-REP03": {
+      "metrics": 3625,
+      "producer_summaries": 23
+    },
+    "CORE-T03-REP04": {
+      "metrics": 3625,
+      "producer_summaries": 23
+    },
+    "CORE-T03-REP05": {
+      "metrics": 3625,
+      "producer_summaries": 23
+    },
+    "CORE-T04-REP01": {
+      "metrics": 3625,
+      "producer_summaries": 23
+    },
+    "CORE-T04-REP02": {
+      "metrics": 3625,
+      "producer_summaries": 23
+    },
+    "CORE-T04-REP03": {
+      "metrics": 3625,
+      "producer_summaries": 23
+    },
+    "CORE-T04-REP04": {
+      "metrics": 3625,
+      "producer_summaries": 23
+    },
+    "CORE-T04-REP05": {
+      "metrics": 3625,
+      "producer_summaries": 23
+    },
+    "CORE-T05-REP01": {
+      "metrics": 6175,
+      "producer_summaries": 38
+    },
+    "CORE-T05-REP02": {
+      "metrics": 6175,
+      "producer_summaries": 38
+    },
+    "CORE-T05-REP03": {
+      "metrics": 6175,
+      "producer_summaries": 38
+    },
+    "CORE-T05-REP04": {
+      "metrics": 6175,
+      "producer_summaries": 38
+    },
+    "CORE-T05-REP05": {
+      "metrics": 6175,
+      "producer_summaries": 38
+    },
+    "CORE-T06-REP01": {
+      "metrics": 6175,
+      "producer_summaries": 38
+    },
+    "CORE-T06-REP02": {
+      "metrics": 6175,
+      "producer_summaries": 38
+    },
+    "CORE-T06-REP03": {
+      "metrics": 6175,
+      "producer_summaries": 38
+    },
+    "CORE-T06-REP04": {
+      "metrics": 6175,
+      "producer_summaries": 38
+    },
+    "CORE-T06-REP05": {
+      "metrics": 6175,
+      "producer_summaries": 38
+    },
+    "CORE-T07-REP01": {
+      "metrics": 11275,
+      "producer_summaries": 68
+    },
+    "CORE-T07-REP02": {
+      "metrics": 11275,
+      "producer_summaries": 68
+    },
+    "CORE-T07-REP03": {
+      "metrics": 11275,
+      "producer_summaries": 68
+    },
+    "CORE-T07-REP04": {
+      "metrics": 11275,
+      "producer_summaries": 68
+    },
+    "CORE-T07-REP05": {
+      "metrics": 11275,
+      "producer_summaries": 68
+    },
+    "CORE-T08-REP01": {
+      "metrics": 11275,
+      "producer_summaries": 68
+    },
+    "CORE-T08-REP02": {
+      "metrics": 11275,
+      "producer_summaries": 68
+    },
+    "CORE-T08-REP03": {
+      "metrics": 11275,
+      "producer_summaries": 68
+    },
+    "CORE-T08-REP04": {
+      "metrics": 11275,
+      "producer_summaries": 68
+    },
+    "CORE-T08-REP05": {
+      "metrics": 11275,
+      "producer_summaries": 68
+    }
+  },
+  "note": "Raw columns preserved. No aggregation, latency filtering, or synthetic values applied."
+}

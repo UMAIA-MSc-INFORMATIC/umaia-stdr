@@ -1,0 +1,74 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "experiment_id": {
+      "title": "Experiment Id",
+      "type": "string"
+    },
+    "sensor_id": {
+      "title": "Sensor Id",
+      "type": "string"
+    },
+    "generated_count": {
+      "title": "Generated Count",
+      "type": "integer"
+    },
+    "publish_attempt_count": {
+      "title": "Publish Attempt Count",
+      "type": "integer"
+    },
+    "published_count": {
+      "title": "Published Count",
+      "type": "integer"
+    },
+    "simulated_drop_count": {
+      "title": "Simulated Drop Count",
+      "type": "integer"
+    },
+    "publish_error_count": {
+      "title": "Publish Error Count",
+      "type": "integer"
+    },
+    "first_sequence_number": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "First Sequence Number"
+    },
+    "last_sequence_number": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Last Sequence Number"
+    }
+  },
+  "required": [
+    "experiment_id",
+    "sensor_id",
+    "generated_count",
+    "publish_attempt_count",
+    "published_count",
+    "simulated_drop_count",
+    "publish_error_count",
+    "first_sequence_number",
+    "last_sequence_number"
+  ],
+  "title": "ProducerSummary",
+  "type": "object"
+}

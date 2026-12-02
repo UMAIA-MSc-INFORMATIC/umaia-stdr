@@ -1,0 +1,130 @@
+{
+  "$defs": {
+    "Profile": {
+      "enum": [
+        "ByPass",
+        "Medium_Signal",
+        "Poor_Signal"
+      ],
+      "title": "Profile",
+      "type": "string"
+    },
+    "QoS": {
+      "enum": [
+        0,
+        1,
+        2
+      ],
+      "title": "QoS",
+      "type": "integer"
+    },
+    "SensorType": {
+      "enum": [
+        "luminosity",
+        "temperature",
+        "humidity",
+        "door",
+        "presence"
+      ],
+      "title": "SensorType",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "experiment_id": {
+      "title": "Experiment Id",
+      "type": "string"
+    },
+    "message_id": {
+      "title": "Message Id",
+      "type": "string"
+    },
+    "node_id": {
+      "title": "Node Id",
+      "type": "string"
+    },
+    "room_id": {
+      "title": "Room Id",
+      "type": "string"
+    },
+    "sensor_id": {
+      "title": "Sensor Id",
+      "type": "string"
+    },
+    "sensor_type": {
+      "$ref": "#/$defs/SensorType"
+    },
+    "sequence_number": {
+      "title": "Sequence Number",
+      "type": "integer"
+    },
+    "generated_at_utc": {
+      "format": "date-time",
+      "title": "Generated At Utc",
+      "type": "string"
+    },
+    "received_at_utc": {
+      "format": "date-time",
+      "title": "Received At Utc",
+      "type": "string"
+    },
+    "processed_at_utc": {
+      "format": "date-time",
+      "title": "Processed At Utc",
+      "type": "string"
+    },
+    "latency_ms": {
+      "title": "Latency Ms",
+      "type": "number"
+    },
+    "deadline_ms": {
+      "title": "Deadline Ms",
+      "type": "integer"
+    },
+    "deadline_met": {
+      "title": "Deadline Met",
+      "type": "boolean"
+    },
+    "duplicate": {
+      "title": "Duplicate",
+      "type": "boolean"
+    },
+    "operationally_accepted": {
+      "title": "Operationally Accepted",
+      "type": "boolean"
+    },
+    "configured_qos": {
+      "$ref": "#/$defs/QoS"
+    },
+    "degradation_profile": {
+      "$ref": "#/$defs/Profile"
+    },
+    "clock_anomaly": {
+      "title": "Clock Anomaly",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "experiment_id",
+    "message_id",
+    "node_id",
+    "room_id",
+    "sensor_id",
+    "sensor_type",
+    "sequence_number",
+    "generated_at_utc",
+    "received_at_utc",
+    "processed_at_utc",
+    "latency_ms",
+    "deadline_ms",
+    "deadline_met",
+    "duplicate",
+    "operationally_accepted",
+    "configured_qos",
+    "degradation_profile",
+    "clock_anomaly"
+  ],
+  "title": "ProcessedMetric",
+  "type": "object"
+}

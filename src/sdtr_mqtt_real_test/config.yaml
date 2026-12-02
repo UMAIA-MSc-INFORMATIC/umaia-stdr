@@ -1,0 +1,15 @@
+mqtt:
+  host: 192.168.1.147
+  port: 40000
+  username: sdtr
+  password: sdtr123
+  keepalive_seconds: 30
+sensor:
+  node_id: windows-room
+  room_id: T1.01
+  experiment_id: EXP-CONNECTIVITY-001
+  qos: 1
+  degradation_profile: ByPass
+  count: 10
+  period_seconds: 2.0
+  seed: 52162

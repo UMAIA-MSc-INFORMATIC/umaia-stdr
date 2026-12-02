@@ -1,0 +1,20 @@
+schema_version: "1.0"
+mqtt: {host: 192.168.1.147, port: 40000, username: sdtr, password_env: SDTR_MQTT_PASSWORD, keepalive_seconds: 30}
+experiment: {mode: CORE, experiment_id: PILOT-INTEGRATION-001, qos: 1, degradation_profile: ByPass, random_seed: 52162}
+node:
+  node_id: windows-kitchen
+  room_id: kitchen
+  sensors: [luminosity, temperature, humidity]
+sensors:
+  luminosity: {period_ms: 1000, deadline_ms: 800, unit: lux, minimum: 0, maximum: 1000, initial: 300, max_step: 40}
+  temperature: {period_ms: 2000, deadline_ms: 1000, unit: C, minimum: 15, maximum: 30, initial: 21, max_step: 0.3}
+  humidity: {period_ms: 5000, deadline_ms: 2000, unit: percent, minimum: 30, maximum: 80, initial: 50, max_step: 1}
+degradation_profiles:
+  ByPass: {base_delay_ms: 0, jitter_ms: 0, loss_probability: 0.0}
+  Medium_Signal: {base_delay_ms: 40, jitter_ms: 20, loss_probability: 0.01}
+  Poor_Signal: {base_delay_ms: 150, jitter_ms: 100, loss_probability: 0.05}
+runtime:
+  duration_seconds: 60
+  status_interval_seconds: 10
+  log_each_message: false
+  stop_on_mqtt_command: true
